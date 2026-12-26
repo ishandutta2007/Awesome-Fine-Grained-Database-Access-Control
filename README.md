@@ -6,7 +6,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Fine-Grained-Database-Access-Control/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Fine-Grained-Database-Access-Control/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Fine-Grained-Database-Access-Control?style=flat-square&color=yellow" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Fine-Grained-Database-Access-Control/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Fine-Grained-Database-Access-Control?style=flat-square&color=yellow" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -56,75 +56,75 @@ The global **database security market** is estimated at **$9.6B–$10.0B in 2026
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending):*
+*Sorted by GitHub_Stars (descending):*
 
-- **[PostgREST (`PostgREST/postgrest`)](https://github.com/PostgREST/postgrest)** [![GitHub stars](https://img.shields.io/github/stars/PostgREST/postgrest?style=social&color=white)](https://github.com/PostgREST/postgrest/stargazers)  
+- **[PostgREST (`PostgREST/postgrest`)](https://github.com/PostgREST/postgrest)** [![GitHub_Stars](https://img.shields.io/github/stars/PostgREST/postgrest?style=social&color=white)](https://github.com/PostgREST/postgrest/stargazers)  
   Standalone web server turning PostgreSQL databases directly into a RESTful API, automatically decoding bearer JWT claims into session variables (`request.jwt.claims`) to drive PostgreSQL Row-Level Security (RLS).
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Universal semantic layer enforcing dynamic row-level security (`queryRewrite`) and member-level visibility rules across analytical SQL warehouses and BI dashboards.
 
-- **[Teleport (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Zero-Trust Infrastructure Access and Privileged Access Management (PAM) platform issuing short-lived mTLS database certificates, Slack JIT access approvals, and full SQL query audit logs.
 
-- **[Casbin (`casbin/casbin`)](https://github.com/casbin/casbin)** [![GitHub stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
+- **[Casbin (`casbin/casbin`)](https://github.com/casbin/casbin)** [![GitHub_Stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
   Powerful, efficient authorization library supporting ACL, RBAC, ABAC, and ReBAC models across Go, Python, Node.js, Java, and Rust, with adapters for SQL/ORM row-level filtering.
 
-- **[Microsoft Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Microsoft Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   PII detection and anonymization SDK scanning database exports, CDC streams, and query outputs to redact SSNs, credit cards, phone numbers, and names in real time.
 
-- **[Open Policy Agent (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF graduated policy-as-code engine supporting **Partial Evaluation**, which compiles Rego ABAC policies directly into SQL `WHERE` clauses (`Prisma` / `SQLAlchemy` / `PostgreSQL`) for pushdown row filtering.
 
-- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao)** [![GitHub_Stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
   Open-source secrets management and encryption-as-a-service platform dynamically generating short-lived, auto-expiring PostgreSQL/MySQL/MongoDB credentials alongside column-level Format-Preserving Encryption (FPE).
 
-- **[SpiceDB (`authzed/spicedb`)](https://github.com/authzed/spicedb)** [![GitHub stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers)  
+- **[SpiceDB (`authzed/spicedb`)](https://github.com/authzed/spicedb)** [![GitHub_Stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers)  
   Google Zanzibar-inspired Relationship-Based Access Control (ReBAC) database resolving complex organizational hierarchies and shared-record permissions before or alongside database queries.
 
-- **[ProxySQL (`sysown/proxysql`)](https://github.com/sysown/proxysql)** [![GitHub stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
+- **[ProxySQL (`sysown/proxysql`)](https://github.com/sysown/proxysql)** [![GitHub_Stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
   High-performance protocol-aware proxy for MySQL/MariaDB featuring regex-based query rules, query rewriting, firewall blocking, and per-user connection routing.
 
-- **[OpenFGA (`openfga/openfga`)](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+- **[OpenFGA (`openfga/openfga`)](https://github.com/openfga/openfga)** [![GitHub_Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
   CNCF Zanzibar-inspired fine-grained authorization system designed for high-throughput ReBAC permission checks and relationship-based data filtering.
 
-- **[Ory Keto (`ory/keto`)](https://github.com/ory/keto)** [![GitHub stars](https://img.shields.io/github/stars/ory/keto?style=social&color=white)](https://github.com/ory/keto/stargazers)  
+- **[Ory Keto (`ory/keto`)](https://github.com/ory/keto)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/keto?style=social&color=white)](https://github.com/ory/keto/stargazers)  
   Open-source Google Zanzibar-based permission server providing low-latency gRPC/REST APIs for fine-grained ReBAC access control.
 
-- **[Cerbos (`cerbos/cerbos`)](https://github.com/cerbos/cerbos)** [![GitHub stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
+- **[Cerbos (`cerbos/cerbos`)](https://github.com/cerbos/cerbos)** [![GitHub_Stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
   Self-hosted authorization engine written in Go featuring a **Query Plan API** that translates YAML attribute/role policies into abstract syntax trees for database-level row filtering.
 
-- **[PgBouncer (`pgbouncer/pgbouncer`)](https://github.com/pgbouncer/pgbouncer)** [![GitHub stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+- **[PgBouncer (`pgbouncer/pgbouncer`)](https://github.com/pgbouncer/pgbouncer)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
   Lightweight connection pooler for PostgreSQL supporting per-user authentication, `auth_query` credential lookups, and transaction-level session isolation.
 
-- **[HashiCorp Boundary (`hashicorp/boundary`)](https://github.com/hashicorp/boundary)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
+- **[HashiCorp Boundary (`hashicorp/boundary`)](https://github.com/hashicorp/boundary)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
   Identity-based privileged access management service orchestrating session-based, dynamic-credential database connections without exposing network ports or static passwords.
 
-- **[Supavisor (`supabase/supavisor`)](https://github.com/supabase/supavisor)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supavisor?style=social&color=white)](https://github.com/supabase/supavisor/stargazers)  
+- **[Supavisor (`supabase/supavisor`)](https://github.com/supabase/supavisor)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supavisor?style=social&color=white)](https://github.com/supabase/supavisor/stargazers)  
   Cloud-native, multi-tenant PostgreSQL connection pooler built in Elixir for high-concurrency serverless and RLS-backed applications.
 
-- **[Apache Polaris (`apache/polaris`)](https://github.com/apache/polaris)** [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
+- **[Apache Polaris (`apache/polaris`)](https://github.com/apache/polaris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
   Open-source Apache Iceberg REST catalog implementing fine-grained table/namespace RBAC and credential vending for analytical lakehouse databases.
 
-- **[Cedar (`cedar-policy/cedar`)](https://github.com/cedar-policy/cedar)** [![GitHub stars](https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white)](https://github.com/cedar-policy/cedar/stargazers)  
+- **[Cedar (`cedar-policy/cedar`)](https://github.com/cedar-policy/cedar)** [![GitHub_Stars](https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white)](https://github.com/cedar-policy/cedar/stargazers)  
   Fast, formally verified authorization policy language and evaluation engine created by AWS in Rust for expressive, analyzable RBAC and ABAC permission rules.
 
-- **[pgAudit (`pgaudit/pgaudit`)](https://github.com/pgaudit/pgaudit)** [![GitHub stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
+- **[pgAudit (`pgaudit/pgaudit`)](https://github.com/pgaudit/pgaudit)** [![GitHub_Stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
   Essential PostgreSQL extension providing granular session and object-level SQL audit logging (`SELECT`, `INSERT`, `UPDATE`, `DELETE`, `DDL`) required for SOX, PCI-DSS, HIPAA, and GDPR compliance.
 
-- **[Lakekeeper (`lakekeeper/lakekeeper`)](https://github.com/lakekeeper/lakekeeper)** [![GitHub stars](https://img.shields.io/github/stars/lakekeeper/lakekeeper?style=social&color=white)](https://github.com/lakekeeper/lakekeeper/stargazers)  
+- **[Lakekeeper (`lakekeeper/lakekeeper`)](https://github.com/lakekeeper/lakekeeper)** [![GitHub_Stars](https://img.shields.io/github/stars/lakekeeper/lakekeeper?style=social&color=white)](https://github.com/lakekeeper/lakekeeper/stargazers)  
   Apache Iceberg REST catalog written in Rust featuring built-in OpenFGA integration for fine-grained lakehouse access control.
 
-- **[Apache Ranger (`apache/ranger`)](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+- **[Apache Ranger (`apache/ranger`)](https://github.com/apache/ranger)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
   Enterprise-grade data security framework enforcing centralized row-level filtering, dynamic column masking, and tag-based access policies across Trino, Presto, Spark, Hive, and Kafka.
 
-- **[Hoop.dev (`hoophq/hoop`)](https://github.com/hoophq/hoop)** [![GitHub stars](https://img.shields.io/github/stars/hoophq/hoop?style=social&color=white)](https://github.com/hoophq/hoop/stargazers)  
+- **[Hoop.dev (`hoophq/hoop`)](https://github.com/hoophq/hoop)** [![GitHub_Stars](https://img.shields.io/github/stars/hoophq/hoop?style=social&color=white)](https://github.com/hoophq/hoop/stargazers)  
   Developer-first database and server access gateway featuring Zero-Trust SSO/MFA, AI-assisted PII data masking on query results, peer-review approvals, and session recording.
 
-- **[pg_tle (`aws/pg_tle`)](https://github.com/aws/pg_tle)** [![GitHub stars](https://img.shields.io/github/stars/aws/pg_tle?style=social&color=white)](https://github.com/aws/pg_tle/stargazers)  
+- **[pg_tle (`aws/pg_tle`)](https://github.com/aws/pg_tle)** [![GitHub_Stars](https://img.shields.io/github/stars/aws/pg_tle?style=social&color=white)](https://github.com/aws/pg_tle/stargazers)  
   PostgreSQL Trusted Language Extensions enabling teams to deploy custom security hooks, password checks, and fine-grained policy functions safely in managed or self-hosted Postgres.
 
-- **[PostgreSQL Row-Level Security (`postgres/postgres`)](https://github.com/postgres/postgres)** [![GitHub stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
+- **[PostgreSQL Row-Level Security (`postgres/postgres`)](https://github.com/postgres/postgres)** [![GitHub_Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
   Flagship database-native fine-grained security engine enforcing `CREATE POLICY` row filtering (`USING` / `WITH CHECK`) and column-level `SELECT`/`UPDATE` privileges directly inside PostgreSQL.
 
 - **[PostgreSQL Anonymizer (`dalibo/postgresql_anonymizer`)](https://gitlab.com/dalibo/postgresql_anonymizer)**  
@@ -151,3 +151,12 @@ Thank you for visiting **Awesome Fine-Grained Database Access Control**! If you 
 - 🍴 **Fork** it to customize or contribute
 - 📢 **Share** it with your team and community
 - ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Fine-Grained-Database-Access-Control&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Fine-Grained-Database-Access-Control_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Fine-Grained-Database-Access-Control_growth.svg">
+  </picture>
+</a>
