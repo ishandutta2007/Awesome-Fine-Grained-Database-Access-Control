@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Virtual Private Database (VPD) & Oracle Data Safe](https://oracle.com)**  
-
-  Database-enforced fine-grained access control dynamically appending `WHERE` security predicates to SQL queries alongside automated sensitive-data discovery, column masking, and activity auditing.
-
-
-
-- **[Cyral](https://cyral.com)**  
-
-  Cloud-native data security proxy intercepting database and warehouse connections to enforce SSO/MFA, row/column masking, query-level access policies, and real-time data activity monitoring.
-
-
-
-- **[Satori](https://satoricyber.com)**  
-
-  Agentless Data Security Posture Management (DSPM) and Universal Data Access Service enforcing dynamic masking, row-level filtering, and Just-in-Time (JIT) access across databases and warehouses without code changes.
-
-
-
-- **[Immuta](https://immuta.com)**  
-
-  Automated Data Security Platform enforcing dynamic attribute-based access control (ABAC), row-level filtering, column masking, and differential privacy across Snowflake, Databricks, BigQuery, and Redshift.
-
-
-
-- **[Privacera](https://privacera.com)**  
-
-  Cloud data security and governance platform (built by the creators of Apache Ranger) providing centralized row/column-level permissions, PII discovery, and encryption across cloud databases and data lakes.
-
-
-
-- **[Okera (by Databricks / Unity Catalog)](https://databricks.com)**  
-
-  Universal data authorization and fine-grained governance layer enforcing attribute-based row and column security policies across analytical lakes, SQL endpoints, and AI workloads.
-
-
-
-- **[StrongDM](https://strongdm.com)**  
-
-  Zero-Trust Privileged Access Management (PAM) and infrastructure access platform managing SSO/MFA authentication, temporary database credentials, and full SQL query session replay.
-
-
-
-- **[Supabase (PostgreSQL Row-Level Security & Vault)](https://supabase.com)**  
-
-  Managed PostgreSQL and Backend-as-a-Service platform making declarative SQL `CREATE POLICY` Row-Level Security, JWT claim propagation, and encrypted column secrets first-class primitives.
-
-
-
-- **[Permit.io](https://permit.io)**  
-
-  Full-stack Authorization-as-a-Service platform uniting RBAC, ABAC, and ReBAC policy modeling with a no-code UI, GitOps policy sync (OPA/Cedar), and low-latency edge PDPs.
-
-
-
-- **[Cerbos Cloud](https://cerbos.dev)**  
-
-  Managed control plane for the open-source Cerbos authorization engine offering collaborative YAML policy authoring, CI/CD testing, audit logs, and globally distributed policy decision points.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle VPD & Data Safe](https://oracle.com)** | Database-enforced fine-grained access control dynamically appending `WHERE` security predicates to SQL queries alongside sensitive-data discovery, column masking, and auditing. | Included at no extra cost with eligible OCI paid DBs; overages billed per target DB. | Free tier up to 1M audit records/month and 1,000 work requests/month per target DB. | ~$370B Market Cap ($67.36B FY26 Revenue) |
+| **[Okera (Databricks Unity Catalog)](https://databricks.com)** | Universal data authorization and fine-grained governance layer enforcing attribute-based row and column security policies across analytical lakes, SQL endpoints, and AI workloads. | Core governance included free with Databricks workspaces (starts at ~$0.07/DBU compute). | Databricks Community Edition (free forever, non-production) or 14-day cloud free trial. | $236B Valuation ($8B+ Revenue Run-Rate) |
+| **[Supabase (RLS & Vault)](https://supabase.com)** | Managed PostgreSQL and BaaS platform making declarative SQL `CREATE POLICY` Row-Level Security, JWT claim propagation, and encrypted column secrets first-class primitives. | Pro Plan starts at $25/month per organization + usage-based overages. | Free forever: 2 active projects, 500 MB DB, 50k MAUs, 1 GB storage, 5 GB egress (pauses after 1 week inactivity). | ~$10.5B–$11B Valuation ($170M–$400M Est. ARR) |
+| **[Immuta](https://immuta.com)** | Automated Data Security Platform enforcing dynamic ABAC, row-level filtering, column masking, and differential privacy across Snowflake, Databricks, BigQuery, and Redshift. | Enterprise quote-based (typically ~$50,000+/year depending on data volume and platforms). | No free-forever tier; sales-led Proof of Concept (PoC) / trial available on request. | $1B Valuation (~$113M Est. Revenue) |
+| **[StrongDM](https://strongdm.com)** | Zero-Trust Privileged Access Management (PAM) and infrastructure access platform managing SSO/MFA authentication, temporary database credentials, and full SQL query session replay. | Starts at $50/user/month (annual commitment, typically 10–20 seat minimum). | 14-day free trial (or custom enterprise PoC via sales). | $270M Valuation ($16M–$38M Est. ARR; acquired by Delinea) |
+| **[Privacera](https://privacera.com)** | Cloud data security and governance platform (by the creators of Apache Ranger) providing centralized row/column-level permissions, PII discovery, and encryption. | Enterprise quote-based (scales by integrated data sources and deployment size). | No free-forever tier; sales-led free trial / PoC available on request. | ~$260M Est. Valuation ($22.7M–$38.5M Est. ARR) |
+| **[Cyral](https://cyral.com)** | Cloud-native data security proxy intercepting database and warehouse connections to enforce SSO/MFA, row/column masking, query-level access policies, and activity monitoring. | Historically started at ~$50/identity or repository/month; enterprise tiers custom. | Free risk assessment / trial available via Varonis integration. | ~$25M Acquisition by Varonis ($3M–$9M Pre-acq. Est. Revenue) |
+| **[Satori](https://satoricyber.com)** | Agentless DSPM and Universal Data Access Service enforcing dynamic masking, row-level filtering, and Just-in-Time (JIT) access across databases and warehouses. | Enterprise subscription (~$95,000 average ACV; scales by data sources). | No public self-serve free trial; sales-led PoC/demo via website or AWS Marketplace. | $25.25M Total Funding (Acquired by Commvault in Jul 2025) |
+| **[Permit.io](https://permit.io)** | Full-stack Authorization-as-a-Service platform uniting RBAC, ABAC, and ReBAC policy modeling with a no-code UI, GitOps policy sync (OPA/Cedar), and edge PDPs. | Startup tier starts at $150/month (up to 10,000 MAUs). | Free forever: up to 1,000 MAUs, 20 tenants, 3 environments, unlimited PDPs. | $14M Total Funding (~$1.5M Est. ARR) |
+| **[Cerbos Cloud](https://cerbos.dev)** | Managed control plane for the open-source Cerbos authorization engine offering collaborative YAML policy authoring, CI/CD testing, audit logs, and distributed PDPs. | Development tier starts at $25/month (100 MAPs, ~$0.25/additional MAP); Production from $933/month. | Free forever (PoC): up to 100 MAPs, 1 workspace, 2 developers, 2 PDPs, 1-week audit logs. | ~$11M–$15.3M Total Funding (Seed/Early Stage) |
 
 
 
